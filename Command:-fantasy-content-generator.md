@@ -1,5 +1,3 @@
-# Command: fantasy-content-generator
-
 ## General
 Aliases: `%fcg`, `%generate`, `%gen`
 
