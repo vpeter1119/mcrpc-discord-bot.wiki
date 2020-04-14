@@ -1,24 +1,32 @@
 # Command: fantasy-content-generator
 
-## General notes
-Development plans:
-* support for the following sets from [@thomascgray/fantasy-content-generator](https://github.com/thomascgray/fantasy-content-generator)
-	* **`Names`** → supported, without parameters
-	* **`NPCs`** → supported, without parameters
-	* **`Settlements`**
+## General
+Aliases: `%fcg`, `%generate`, `%gen`
+
+Description: Uses the functions of [Fantasy Content Generator](https://github.com/thomascgray/fantasy-content-generator) by Tom Gray.
 
 ## Subcommands (actions)
 
 ### Name
-Parameters to add:
+Usage: `%fcg name [optional parameters]`
+
+Parameters:
 * `-r`: race
 * `-g`: gender
 
 ### NPC
-Parameters to add:
+Usage: `%fcg npc [optional parameters]`
+
+Parameters:
 * `-r`: race
 * `-g`: gender
 * `-s`: seed, to access a previously generated character
+* `-wa`: worldanvil, appends a link at the end of the response that creates a new article on WorldAnvil
 
 ### Settlements
-This set is currently not supported.
+Usage: `%fcg [settlement/sett/town/city/s] [optional parameters]`
+
+Parameters:
+* `-t`: type, can be any of the following: `thorp`, `hamlet`, `village`, `small_town`, `medium_town`, `large_town`, `small_city`, `medium_city`, `large_city`, `great_city`, `metropolis`
+* `-n`: name, if not specified, the bot will choose a random name
+* `-wa`: worldanvil, appends a link for both the settlement and the establishment at the end of the response that create new articles on WorldAnvil
