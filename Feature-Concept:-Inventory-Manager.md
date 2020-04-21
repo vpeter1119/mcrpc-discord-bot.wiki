@@ -15,3 +15,13 @@ As a user, I want to:
 * [web only] drag & drop items to containers
 * keep track of currency and weight
 * [optional] handle non-coin currency (such as gems and art objects)
+
+## Implementation
+
+### Mongoose Model
+
+Add a new model called "Inventory", with the following structure:
+	Inventory
+	 ∟ Containers
+	    ∟ Default Container: for equipment not included in other containers
+	    ∟ Other Containers: for Backpack, Pouch, Sack, etc.
