@@ -6,4 +6,4 @@ Issue: [#33 Inventory manager](https://github.com/vpeter1119/mcrpc-discord-bot/i
 
 ## Countdown/Timer Command
 
-Implemented with [v0.6.0](https://github.com/vpeter1119/mcrpc-discord-bot/releases/tag/v0.6.0).
+Implemented with [v0.5.0](https://github.com/vpeter1119/mcrpc-discord-bot/releases/tag/v0.5.0).
