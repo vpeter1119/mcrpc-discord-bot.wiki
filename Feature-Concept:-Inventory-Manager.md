@@ -4,7 +4,7 @@ Inventory Manager will be a new feature that encompasses all of the project, inc
 
 ### Goal
 
-As a user, I want to be able to:
+As a user, I want to:
 * use the below features through Discord commands and a website
 * register an inventory for my character
 * have private access to my inventory
