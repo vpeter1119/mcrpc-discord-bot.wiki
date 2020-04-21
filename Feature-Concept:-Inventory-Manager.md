@@ -21,6 +21,7 @@ As a user, I want to:
 ### Mongoose Model
 
 Add a new model called "Inventory", with the following structure:
+
 	Inventory
 	 ∟ Containers
 	    ∟ Default Container: for equipment not included in other containers
